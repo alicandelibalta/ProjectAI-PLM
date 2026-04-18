@@ -16,14 +16,14 @@ class TolerancePipeline:
             self.model = joblib.load(self.model_path)
 
     def run(self, file_path):
-        # 1. Servisi kullan: Hacim ve Yüzey Alanı hesapla
+
         results = VolumeService.process_step_file(file_path)
 
         if results["status"] == "Failure":
             return f"Hata: {results['error']}"
 
         # 2. ML Tahmini (Model varsa)
-        status = "Pending"  # Varsayılan
+        status = "Pending"
         score = 0.0
 
         if self.model:

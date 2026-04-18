@@ -2,7 +2,7 @@ class BasePipeline:
     def execute(self, step_entry, db):
         print(f"--- {self.__class__.__name__} Başlatıldı ---")
         try:
-            result = self.run(step_entry, db) # Gerçek işi yapan alt sınıftaki metot
+            result = self.run(step_entry, db)
             return result
         except Exception as e:
             print(f"Hata oluştu: {e}")
