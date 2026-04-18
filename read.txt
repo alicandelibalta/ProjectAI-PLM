@@ -1,0 +1,7 @@
+cmd den yeni bi python ortamı kurduk adı "plm environment" python 3.10 versiyonlu.
+
+python ortamına girmek için "conda activate plm"
+çıkmak için "conda deactivate plm" demen lazım.
+
+Python ortama geçmek için ctrl+Shift+p ile şunu yaz "Python: Select Interpreter" burda çıkan seçeneklerde python 3.10 plm ortamını seç.
+
